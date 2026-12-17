@@ -1,0 +1,10 @@
+<launch>
+    <node pkg="marco_polo" type="polo_callout.py" name="polo_callout_node" output="screen" />
+
+    <node pkg="marco_polo" type="command.py" name="command_node" output="screen" />
+
+    <node pkg="marco_polo" type="polo_yolo.py" name="yolo_detector" output="screen"
+          cwd="node" />
+          
+    <node pkg="marco_polo" type="polo_motion.py" name="polo_motion_node" output="screen" />
+</launch>
