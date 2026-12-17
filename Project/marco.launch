@@ -1,0 +1,8 @@
+<launch>
+    <node pkg="marco_polo" type="marco_callout.py" name="marco_callout_node" output="screen" />
+
+    <node pkg="marco_polo" type="command.py" name="command_node" output="screen"
+          cwd="node" />
+          
+    <node pkg="marco_polo" type="marco_motion.py" name="marco_motion_node" output="screen" />
+</launch>
